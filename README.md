@@ -16,7 +16,6 @@ A free Telegram bot that teaches Python in English and Hausa. Built with Python,
 3. Set the environment variables `TELEGRAM_TOKEN`, `GEMINI_KEY` and `GEMINI_MODEL`.
 4. Run `python bot.py`
 
-Never commit your keys. This repo ignores `run.sh` and `tutor.db` for that reason.
 
 ## Bayani a Hausa
 PythonlegendBot malamin Python ne na kyauta a Telegram. Yana koyar da Python da Hausa ko Turanci, yana tunawa da ci gaban ɗalibi, yana ba da atisaye a kan abin da ya fi wahala, kuma yana karɓar ra'ayin masu amfani.
